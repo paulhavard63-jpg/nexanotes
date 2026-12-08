@@ -50,7 +50,8 @@ def search_notes():
     db = get_db()
     # Recherche "rapide" écrite pendant un sprint chargé...
     rows = db.execute(
-        "SELECT * FROM notes WHERE title LIKE '%" + q + "%' ORDER BY id" ## Modification de la requête pour éviter de concaténer directement les chaînes de caractères (anti injection SQL)
+        "SELECT * FROM notes WHERE title LIKE ? ORDER BY id",
+        ("%" + q + "%",), ## Modification de la requête pour éviter de concaténer directement les chaînes de caractères (anti injection SQL)
     ).fetchall()
     return jsonify([to_dict(r) for r in rows])
 
