@@ -55,7 +55,7 @@
     <p>Afin de provoquer un échec dans le pull request, nous avons modifier le fichier "test_notes.py" :</p>
     <img src="Etape 4 - CE1.png" alt="Etape 4 - CE1.png" width="600">
     <p>Sur cette capture d'écran, nous pouvons voir que j'ai modifié le code de sortie de la fonction "test_create_and_get" pour que la fonction renvoie une erreur. Ainsi, lors du test effectué par Github, la fonction renvoie une erreur et le workflow CI est arrêté :</p>
-    <img src="Etape 3 - CE2.png" alt="Etape 3 - CE2.png" width="600">
+    <img src="Etape 3.png" alt="Etape 3 - CE2.png" width="600">
     <p style="text-align: center; font-style: italic;">Note : Vu que la capture d'écran a été faite plus tard dans le cours, il y a plus de pull request qui apparaissent dans Github. Celle qui nous intéresse est la deuxième en partant du bas.</p>
     <p>Ici, nous pouvons voir que la pull request a échoué à cause de l'erreur que nous avons provoqué</p>
 </div>
